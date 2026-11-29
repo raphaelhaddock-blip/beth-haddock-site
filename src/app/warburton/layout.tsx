@@ -3,13 +3,12 @@ import { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Warburton Advisers | Governance & Compliance for Digital Assets",
   description:
-    "Sustainable governance and compliance solutions for blockchain and financial services. Fractional GC, Board Services, and Strategic Advisory from deep institutional experience.",
+    "Sustainable governance and compliance solutions for blockchain and financial services. Board governance and strategic advisory from deep institutional experience.",
   keywords: [
     "warburton advisers",
     "crypto compliance firm",
     "digital asset governance",
     "blockchain legal services",
-    "fractional GC services",
     "fintech compliance advisory",
     "NYDFS licensing",
     "stablecoin governance",

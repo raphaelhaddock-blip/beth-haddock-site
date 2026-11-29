@@ -11,12 +11,6 @@ import { track } from "@vercel/analytics";
 
 const services = [
   {
-    title: "Fractional GC",
-    description:
-      "Institutional-grade legal leadership without full-time overhead. We embed with your team to build compliance infrastructure that passes regulatory scrutiny and opens the door to institutional capital.",
-    idealFor: "Series A-C crypto/fintech companies",
-  },
-  {
     title: "Board & Governance",
     description:
       "Independent governance for companies bridging traditional finance and decentralized systems. We bring operator experience to board-level oversight—not just a name on letterhead.",
@@ -162,7 +156,7 @@ export default function WarburtonPage() {
             How we can work together
           </motion.h2>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-3 gap-6">
             {services.map((service, index) => (
               <motion.button
                 key={service.title}
@@ -171,7 +165,7 @@ export default function WarburtonPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="group p-8 bg-[#0A0A0A] border border-[#262626] hover:border-[#D4AF37] transition-colors block text-left"
+                className="group p-8 bg-[#0A0A0A] border border-[#262626] hover:border-[#D4AF37] transition-colors flex flex-col justify-start h-full text-left"
               >
                 <h3 className="font-[family-name:var(--font-playfair)] text-2xl mb-4 group-hover:text-[#D4AF37] transition-colors">
                   {service.title}
