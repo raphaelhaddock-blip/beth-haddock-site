@@ -31,7 +31,8 @@ const playfair = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://www.bethhaddock.com"),
+  metadataBase: new URL("https://bethhaddock.com"),
+  alternates: { canonical: "/" },
   title: "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor",
   description:
     "Chief Legal Officer · Board Director · Strategic Advisor. Advancing responsible innovation in digital finance.",
