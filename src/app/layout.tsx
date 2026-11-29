@@ -18,10 +18,11 @@ const playfair = Playfair_Display({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.bethhaddock.com"),
-  title: "Beth Haddock | Strategic Leadership",
+  title: "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor",
   description:
-    "Board Director & Strategic Advisor. Bridging the gap between institutional Wall Street governance and the digital asset economy.",
+    "Chief Legal Officer, board director and strategic advisor. Advancing responsible innovation in digital finance.",
   keywords: [
+    "chief legal officer",
     "board director",
     "strategic advisor",
     "digital assets",
@@ -32,9 +33,9 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Beth Haddock" }],
   openGraph: {
-    title: "Beth Haddock | Strategic Leadership",
+    title: "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor",
     description:
-      "Board Director & Strategic Advisor. Bridging institutional governance and the digital asset economy.",
+      "Chief Legal Officer, board director and strategic advisor. Advancing responsible innovation in digital finance.",
     url: "https://bethhaddock.com",
     siteName: "Beth Haddock",
     locale: "en_US",
@@ -42,9 +43,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Beth Haddock | Strategic Leadership",
+    title: "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor",
     description:
-      "Board Director & Strategic Advisor. Bridging institutional governance and the digital asset economy.",
+      "Chief Legal Officer, board director and strategic advisor. Advancing responsible innovation in digital finance.",
   },
 };
 
@@ -56,9 +57,10 @@ const jsonLd = {
       "@type": "Person",
       "@id": "https://bethhaddock.com/#person",
       name: "Beth Haddock",
-      jobTitle: "Board Director & Strategic Advisor",
+      jobTitle: "Chief Legal Officer",
+      worksFor: { "@type": "Organization", name: "Mesh Connect", url: "https://www.meshpay.com" },
       description:
-        "Strategic counsel bridging institutional finance and digital assets",
+        "Chief Legal Officer, board director and strategic advisor in digital finance",
       url: "https://bethhaddock.com",
       sameAs: ["https://linkedin.com/in/bethhaddock"],
     },

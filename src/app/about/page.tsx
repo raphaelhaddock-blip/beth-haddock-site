@@ -5,12 +5,12 @@ import Footer from "@/components/Footer";
 import ContactButton from "@/components/ContactButton";
 
 export const metadata: Metadata = {
-  title: "About | Beth Haddock — Fractional GC & Board Director for Digital Finance",
+  title: "About | Beth Haddock — Chief Legal Officer, Board Director & Strategic Advisor",
   description:
-    "Beth Haddock has spent 25+ years building the compliance and governance foundations financial institutions run on — now for stablecoin, fintech, and DeFi companies. Former CLO at Franklin Templeton, CCO at Guggenheim, advisor to a16z portfolio companies.",
+    "Beth Haddock is Chief Legal Officer of Mesh Connect, a board director and strategic advisor. Over 25 years she has helped build, govern and grow financial businesses across global financial institutions, stablecoins, digital assets and decentralized finance.",
   keywords: [
     "Beth Haddock",
-    "fractional general counsel crypto",
+    "chief legal officer digital finance",
     "board director stablecoin",
     "financial services compliance",
     "digital asset governance",
@@ -22,13 +22,18 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About | Beth Haddock",
     description:
-      "25+ years building the compliance and governance foundations of financial institutions — now for stablecoin, fintech, and DeFi companies.",
+      "Chief Legal Officer, board director and strategic advisor. Building the foundations for a more open and trustworthy financial system.",
     type: "profile",
     url: "https://bethhaddock.com/about",
   },
 };
 
-const roles = [
+const roles: { role: string; org: string; url?: string }[] = [
+  {
+    role: "Chief Legal Officer",
+    org: "Mesh Connect",
+    url: "https://www.meshpay.com/about-us",
+  },
   {
     role: "Former Chief Legal Officer",
     org: "Franklin Templeton",
@@ -80,24 +85,32 @@ export default function AboutPage() {
             About
           </p>
           <h1 className="font-[family-name:var(--font-playfair)] text-4xl sm:text-5xl md:text-6xl font-normal leading-[1.1] mb-10">
-            I build the foundations that let companies at the frontier of finance{" "}
-            <span className="italic text-[#D4AF37]">stand up to scrutiny.</span>
+            Building the foundations for a{" "}
+            <span className="italic text-[#D4AF37]">more open and trustworthy financial system.</span>
           </h1>
           <div className="space-y-6 text-[#A1A1AA] text-lg md:text-xl leading-relaxed">
             <p>
-              I&apos;ve spent 25+ years building the compliance and governance
-              backbone that financial institutions run on. For the last several,
-              that work has moved to the frontier — stablecoins, digital assets,
-              DeFi, and the AI systems reshaping how finance operates.
+              Over 25 years, I have helped build, govern and grow financial
+              businesses. My experience spans global financial institutions,
+              stablecoins, digital assets, decentralized finance and emerging
+              technologies.
             </p>
             <p>
-              I work with founders and boards at the moments that decide a
-              company&apos;s trajectory: getting licensed, raising institutional
-              capital, responding to an enforcement action, or standing up the
-              legal function that lets the business scale. I&apos;ve done this as
-              an operator, not just an advisor — and that&apos;s the difference
-              between telling someone what the rules are and building something
-              that holds up under them.
+              As a Chief Legal Officer, experienced board director and strategic
+              advisor, I bring commercial judgment, legal expertise and
+              independent perspective to consequential business decisions.
+            </p>
+            <p>
+              I believe responsible innovation requires more than regulatory
+              compliance. Financial markets thrive when sound legal frameworks,
+              effective self-regulation and well-designed economic incentives
+              encourage responsible conduct.
+            </p>
+            <p>
+              I advocate for financial privacy, proportionate regulation and
+              accountable leadership. My work is grounded in the belief that
+              innovation, individual freedom and market integrity can reinforce
+              one another.
             </p>
           </div>
         </div>
@@ -118,7 +131,18 @@ export default function AboutPage() {
                 <h2 className="font-[family-name:var(--font-playfair)] text-xl md:text-2xl text-[#FAFAFA]">
                   {r.role}
                 </h2>
-                <p className="text-[#A1A1AA] sm:text-right">{r.org}</p>
+                {r.url ? (
+                  <a
+                    href={r.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-[#A1A1AA] hover:text-[#D4AF37] transition-colors sm:text-right"
+                  >
+                    {r.org}
+                  </a>
+                ) : (
+                  <p className="text-[#A1A1AA] sm:text-right">{r.org}</p>
+                )}
               </div>
             ))}
           </div>
@@ -195,18 +219,18 @@ export default function AboutPage() {
       <section className="py-24 px-6 border-t border-[#262626]">
         <div className="max-w-3xl mx-auto text-center">
           <h2 className="font-[family-name:var(--font-playfair)] text-3xl md:text-4xl lg:text-5xl mb-6">
-            Building at the frontier of finance?{" "}
-            <span className="italic text-[#D4AF37]">Let&apos;s talk.</span>
+            Moving finance{" "}
+            <span className="italic text-[#D4AF37]">forward.</span>
           </h2>
           <p className="text-[#A1A1AA] text-lg mb-10 max-w-xl mx-auto">
-            I take on a limited number of engagements each year. If the timing and
-            the problem are right, I&apos;d like to hear about it.
+            I welcome dialogue with leaders, boards and policymakers shaping the
+            next generation of financial markets.
           </p>
           <ContactButton
             location="about-cta"
             className="btn-gold inline-flex items-center justify-center gap-3 min-h-[48px]"
           >
-            Book a conversation
+            Connect with me
           </ContactButton>
         </div>
       </section>

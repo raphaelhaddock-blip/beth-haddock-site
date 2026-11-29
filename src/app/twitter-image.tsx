@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
 
-export const alt = "Beth Haddock | Strategic Leadership";
+export const alt = "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor";
 export const size = {
   width: 1200,
   height: 630,
@@ -45,7 +45,7 @@ export default async function Image() {
             marginBottom: 40,
           }}
         >
-          Strategic Advisor
+          Chief Legal Officer
         </div>
 
         {/* Name */}
@@ -70,7 +70,7 @@ export default async function Image() {
             maxWidth: 800,
           }}
         >
-          Bridging Institutional Finance and the Digital Frontier
+          Advancing Responsible Innovation in Digital Finance
         </div>
 
         {/* Bottom accent */}
@@ -98,7 +98,7 @@ export default async function Image() {
               fontSize: 20,
             }}
           >
-            Board Director & Strategic Counsel
+            Chief Legal Officer · Board Director · Strategic Advisor
           </div>
         </div>
       </div>
