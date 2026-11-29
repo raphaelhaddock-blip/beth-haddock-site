@@ -65,6 +65,17 @@ const nextConfig: NextConfig = {
         destination: "/warburton",
         permanent: true,
       },
+      // Guides section removed at Beth's request (2026-11-29)
+      {
+        source: "/guides/:path*",
+        destination: "/insights",
+        permanent: true,
+      },
+      {
+        source: "/guides",
+        destination: "/insights",
+        permanent: true,
+      },
     ];
   },
 };

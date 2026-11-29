@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import ContactForm from "./ContactForm";
 
 type NavProps = {
-  active?: "about" | "warburton" | "guides" | "insights";
+  active?: "about" | "warburton" | "insights";
   alwaysVisible?: boolean;
 };
 
@@ -84,16 +84,6 @@ export default function Nav({ active, alwaysVisible = false }: NavProps) {
                   }`}
                 >
                   Warburton
-                </Link>
-                <Link
-                  href="/guides"
-                  className={`text-sm transition-colors link-gold ${
-                    active === "guides"
-                      ? "text-[#D4AF37]"
-                      : "text-[#A1A1AA] hover:text-[#FAFAFA]"
-                  }`}
-                >
-                  Guides
                 </Link>
                 <Link
                   href="/insights"
@@ -190,23 +180,6 @@ export default function Nav({ active, alwaysVisible = false }: NavProps) {
                   }`}
                 >
                   Warburton
-                </Link>
-              </motion.div>
-              <motion.div
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.15 }}
-              >
-                <Link
-                  href="/guides"
-                  onClick={() => setIsOpen(false)}
-                  className={`text-3xl font-[family-name:var(--font-playfair)] transition-colors ${
-                    active === "guides"
-                      ? "text-[#D4AF37]"
-                      : "text-[#FAFAFA] hover:text-[#D4AF37]"
-                  }`}
-                >
-                  Guides
                 </Link>
               </motion.div>
               <motion.div
