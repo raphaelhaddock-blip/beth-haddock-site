@@ -418,7 +418,7 @@ export default function Home() {
           >
             <div className="absolute inset-0">
               <Image
-                src="/images/beth/hero-bw.jpeg"
+                src="/images/beth/headshot-2026.jpg"
                 alt="Beth Haddock"
                 fill
                 className="object-cover object-top"
