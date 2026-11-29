@@ -34,6 +34,11 @@ const roles: { role: string; org: string; url?: string }[] = [
     org: "Mesh Connect",
     url: "https://www.meshpay.com/about-us",
   },
+  // Below: the "Where I'm Active" list as published Jan 14–17, 2026 (git 990d3c2–c3a838e).
+  { role: "Board of Directors", org: "GMO-Z Trust Company" },
+  { role: "Advisor", org: "Balancer" },
+  { role: "Advisor", org: "Orca" },
+  { role: "Advisor", org: "The Stablecoin Standard" },
 ];
 
 const press: { name: string; detail: string; url?: string }[] = [
