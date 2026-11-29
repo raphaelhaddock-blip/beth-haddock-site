@@ -95,12 +95,6 @@ export const publications: Publication[] = [
     url: "https://www.coindesk.com/business/2024/10/16/planning-for-inevitable-regulatory-change",
   },
   {
-    outlet: "Blockchain Reporter",
-    title: "Stablecoin Standards and Their Role in Shaping the Global Financial Ecosystem",
-    date: "September 2024",
-    url: "https://blockchainreporter.net/beth-haddock-on-stablecoin-standards-and-their-role-in-shaping-the-global-financial-ecosystem/",
-  },
-  {
     outlet: "Bitcoin World",
     title: "An Interview With Stablecoin Standard",
     date: "September 2024",
@@ -167,7 +161,7 @@ export const publications: Publication[] = [
     outlet: "AdvisorEngine",
     title: "What Advisors Need to Know About the SEC, Robo-Advisors and Compliance",
     date: "December 2021",
-    url: "https://www.advisorengine.com/blog-feed/what-advisors-need-to-know-about-the-sec-robo-advisors-and-compliance",
+    url: "https://web.archive.org/web/20250615202832/https://www.advisorengine.com/blog-feed/what-advisors-need-to-know-about-the-sec-robo-advisors-and-compliance",
   },
   {
     outlet: "NSCP Currents",
@@ -185,7 +179,7 @@ export const publications: Publication[] = [
     outlet: "AdvisorEngine",
     title: "Marketing and Sales Compliance Tips for Financial Advisors",
     date: "January 2021",
-    url: "https://www.advisorengine.com/blog-feed/marketing-and-sales-compliance-tips-for-financial-advisors-in-2021",
+    url: "https://web.archive.org/web/20260212191223/https://www.advisorengine.com/blog-feed/marketing-and-sales-compliance-tips-for-financial-advisors-in-2021",
   },
   // 2020
   {
@@ -217,7 +211,7 @@ export const publications: Publication[] = [
     outlet: "AdvisorEngine",
     title: "Best Interests for Advisors: Your Compliance Program's Reality Check",
     date: "August 2019",
-    url: "https://www.advisorengine.com/blog/financial-advisors-compliance-reality-check",
+    url: "https://web.archive.org/web/20191111230242/https://www.advisorengine.com/blog/financial-advisors-compliance-reality-check",
   },
   {
     outlet: "NYU School of Law",

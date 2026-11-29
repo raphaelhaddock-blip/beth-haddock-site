@@ -3,6 +3,7 @@ import Link from "next/link";
 import Footer from "@/components/Footer";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy" },
   title: "Privacy Policy | Beth Haddock",
   description: "Privacy policy for bethhaddock.com - how we collect, use, and protect your information.",
 };

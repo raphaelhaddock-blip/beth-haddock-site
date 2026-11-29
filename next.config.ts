@@ -12,7 +12,7 @@ const nextConfig: NextConfig = {
             value: "warburtonadvisers.com",
           },
         ],
-        destination: "https://www.bethhaddock.com/warburton",
+        destination: "https://bethhaddock.com/warburton",
         permanent: true,
       },
       {
@@ -23,7 +23,7 @@ const nextConfig: NextConfig = {
             value: "www.warburtonadvisers.com",
           },
         ],
-        destination: "https://www.bethhaddock.com/warburton",
+        destination: "https://bethhaddock.com/warburton",
         permanent: true,
       },
       // Standard redirects
