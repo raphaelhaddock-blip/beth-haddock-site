@@ -73,6 +73,12 @@ const focusAreas = [
 const publications = [
   // 2026
   {
+    outlet: "Mesh",
+    title: "Operating Through Fragmentation: The State of Digital Money 2026",
+    date: "2026",
+    url: "https://explore.meshpay.com/operating-through-fragmentation",
+  },
+  {
     outlet: "CoinDesk",
     title: "The Crypto Due Diligence Questions You Forgot to Ask",
     date: "June 2026",
@@ -550,7 +556,7 @@ export default function Home() {
       </motion.section>
 
       {/* Published In */}
-      <section className="py-24 px-6 border-t border-[#262626]">
+      <section id="published" className="scroll-mt-24 py-24 px-6 border-t border-[#262626]">
         <div className="max-w-5xl mx-auto">
           <motion.p
             initial={{ opacity: 0 }}
@@ -581,7 +587,7 @@ export default function Home() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                transition={{ delay: index * 0.05 }}
+                transition={{ delay: Math.min(index, 3) * 0.05 }}
                 className="group flex items-start justify-between gap-8 py-6 border-b border-[#262626] hover:border-[#D4AF37] transition-colors"
               >
                 <div className="flex-1">

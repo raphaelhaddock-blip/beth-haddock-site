@@ -115,11 +115,11 @@ export default function AboutPage() {
             )}
           </div>
           <p className="text-[#A1A1AA] text-lg leading-relaxed">
-            42 published articles and interviews on crypto regulation, stablecoins,
+            43 published articles and interviews on crypto regulation, stablecoins,
             and compliance across outlets including CoinDesk, Decrypt, Nasdaq, and
             Forbes.{" "}
             <Link
-              href="/insights"
+              href="/#published"
               className="text-[#D4AF37] hover:text-[#F5D77A] transition-colors link-gold"
             >
               Read the writing
