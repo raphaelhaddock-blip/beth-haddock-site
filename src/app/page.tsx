@@ -406,18 +406,6 @@ export default function Home() {
                   />
                 </svg>
               </Link>
-
-              <a
-                href="https://content.stablecon.com/stablecoins-most-influential-list"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-[#D4AF37] hover:text-[#F5D77A] transition-colors text-xs sm:text-sm mt-5"
-              >
-                <svg className="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 2l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 14.24l-4.8 2.52.92-5.34-3.88-3.78 5.36-.78L12 2z" />
-                </svg>
-                Named to Stablecoins Most Influential 2026 · Stablecon
-              </a>
             </motion.div>
           </div>
 

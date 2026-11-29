@@ -34,27 +34,6 @@ const roles: { role: string; org: string; url?: string }[] = [
     org: "Mesh Connect",
     url: "https://www.meshpay.com/about-us",
   },
-  {
-    role: "Former Chief Compliance Officer",
-    org: "Guggenheim",
-  },
-  {
-    role: "Advisor",
-    org: "Andreessen Horowitz (a16z) portfolio companies",
-  },
-  {
-    role: "Board Director",
-    org: "Regulated stablecoin issuers",
-  },
-];
-
-const expertise = [
-  "Financial services compliance architecture",
-  "Regulatory strategy for emerging technology",
-  "SEC, FINRA, and NYDFS frameworks",
-  "Institutional adoption of new asset classes",
-  "Stablecoin regulation",
-  "DeFi compliance",
 ];
 
 const press: { name: string; detail: string; url?: string }[] = [
@@ -139,26 +118,6 @@ export default function AboutPage() {
                 ) : (
                   <p className="text-[#A1A1AA] sm:text-right">{r.org}</p>
                 )}
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Areas of Expertise */}
-      <section className="py-20 px-6 border-t border-[#262626]">
-        <div className="max-w-3xl mx-auto">
-          <p className="text-[#a88b63] text-sm tracking-[0.2em] uppercase mb-10">
-            Areas of Expertise
-          </p>
-          <div className="grid sm:grid-cols-2 gap-4">
-            {expertise.map((area) => (
-              <div
-                key={area}
-                className="flex items-start gap-3 border border-[#262626] p-5"
-              >
-                <span className="text-[#D4AF37] mt-1">—</span>
-                <p className="text-[#FAFAFA]">{area}</p>
               </div>
             ))}
           </div>
