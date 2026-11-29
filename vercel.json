@@ -3,13 +3,13 @@
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "warburtonadvisers.com" }],
-      "destination": "https://www.bethhaddock.com/warburton",
+      "destination": "https://bethhaddock.com/warburton",
       "permanent": true
     },
     {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.warburtonadvisers.com" }],
-      "destination": "https://www.bethhaddock.com/warburton",
+      "destination": "https://bethhaddock.com/warburton",
       "permanent": true
     }
   ]
