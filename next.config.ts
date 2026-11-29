@@ -3,29 +3,6 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   async redirects() {
     return [
-      // Redirect warburtonmedia.com to /warburton
-      {
-        source: "/:path*",
-        has: [
-          {
-            type: "host",
-            value: "warburtonmedia.com",
-          },
-        ],
-        destination: "https://www.bethhaddock.com/warburton",
-        permanent: true,
-      },
-      {
-        source: "/:path*",
-        has: [
-          {
-            type: "host",
-            value: "www.warburtonmedia.com",
-          },
-        ],
-        destination: "https://www.bethhaddock.com/warburton",
-        permanent: true,
-      },
       // Redirect warburtonadvisers.com to /warburton
       {
         source: "/:path*",
