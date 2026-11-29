@@ -18,12 +18,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
-      url: `${baseUrl}/guides`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
       url: `${baseUrl}/insights`,
       lastModified: new Date(),
       changeFrequency: "daily",
@@ -43,22 +37,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // Guide pages
-  const guideSlugs = [
-    "new-financial-infrastructure",
-    "stablecoins",
-    "defi",
-    "crypto-compliance",
-    "institutional-crypto",
-    "tokenization",
-  ];
-
-  const guidePages: MetadataRoute.Sitemap = guideSlugs.map((slug) => ({
-    url: `${baseUrl}/guides/${slug}`,
-    lastModified: new Date(),
-    changeFrequency: "monthly" as const,
-    priority: 0.7,
-  }));
-
-  return [...staticPages, ...guidePages];
+  return staticPages;
 }
