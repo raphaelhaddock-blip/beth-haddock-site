@@ -7,7 +7,7 @@ import ContactButton from "@/components/ContactButton";
 export const metadata: Metadata = {
   title: "About | Beth Haddock — Chief Legal Officer, Board Director & Strategic Advisor",
   description:
-    "Beth Haddock is Chief Legal Officer of Mesh Connect, a board director and strategic advisor. Over 25 years she has helped build, govern and grow financial businesses across global financial institutions, stablecoins, digital assets and decentralized finance.",
+    "Over 25 years, I have helped build, govern and grow financial businesses. My experience spans global financial institutions, stablecoins, digital assets, decentralized finance and emerging technologies.",
   keywords: [
     "Beth Haddock",
     "chief legal officer digital finance",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "About | Beth Haddock",
     description:
-      "Chief Legal Officer, board director and strategic advisor. Building the foundations for a more open and trustworthy financial system.",
+      "Building the foundations for a more open and trustworthy financial system.",
     type: "profile",
     url: "https://bethhaddock.com/about",
   },
@@ -226,7 +226,7 @@ export default function AboutPage() {
             location="about-cta"
             className="btn-gold inline-flex items-center justify-center gap-3 min-h-[48px]"
           >
-            Connect with me
+            Connect
           </ContactButton>
         </div>
       </section>

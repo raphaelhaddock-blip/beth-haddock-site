@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.bethhaddock.com"),
   title: "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor",
   description:
-    "Chief Legal Officer, board director and strategic advisor. Advancing responsible innovation in digital finance.",
+    "Chief Legal Officer · Board Director · Strategic Advisor. Advancing responsible innovation in digital finance.",
   keywords: [
     "chief legal officer",
     "board director",
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor",
     description:
-      "Chief Legal Officer, board director and strategic advisor. Advancing responsible innovation in digital finance.",
+      "Chief Legal Officer · Board Director · Strategic Advisor. Advancing responsible innovation in digital finance.",
     url: "https://bethhaddock.com",
     siteName: "Beth Haddock",
     locale: "en_US",
@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Beth Haddock | Chief Legal Officer, Board Director & Strategic Advisor",
     description:
-      "Chief Legal Officer, board director and strategic advisor. Advancing responsible innovation in digital finance.",
+      "Chief Legal Officer · Board Director · Strategic Advisor. Advancing responsible innovation in digital finance.",
   },
 };
 
@@ -74,7 +74,7 @@ const jsonLd = {
       jobTitle: "Chief Legal Officer",
       worksFor: { "@type": "Organization", name: "Mesh Connect", url: "https://www.meshpay.com" },
       description:
-        "Chief Legal Officer, board director and strategic advisor in digital finance",
+        "Advancing responsible innovation in digital finance.",
       url: "https://bethhaddock.com",
       sameAs: ["https://linkedin.com/in/bethhaddock"],
     },

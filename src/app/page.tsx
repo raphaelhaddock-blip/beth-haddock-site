@@ -41,26 +41,10 @@ const headlineFocus = [
 ];
 
 const engagementRoles = [
-  {
-    title: "Executive Leadership",
-    description:
-      "Legal leadership at the executive table, building the legal and compliance foundations that regulated financial businesses grow on.",
-  },
-  {
-    title: "Board Governance",
-    description:
-      "Independent board service for companies bridging traditional finance and blockchain innovation.",
-  },
-  {
-    title: "Strategic Advisory",
-    description:
-      "Counsel to founders and executives on regulatory strategy, institutional readiness and consequential decisions.",
-  },
-  {
-    title: "Policy & Industry Initiatives",
-    description:
-      "Contributing to industry standards, policy dialogue and frameworks that shape how digital finance develops.",
-  },
+  "Executive Leadership",
+  "Board Governance",
+  "Strategic Advisory",
+  "Policy & Industry Initiatives",
 ];
 
 const focusAreas = [
@@ -523,19 +507,16 @@ export default function Home() {
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
             {engagementRoles.map((r, index) => (
               <motion.div
-                key={r.title}
+                key={r}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
                 className="p-6 bg-[#141414] border border-[#262626]"
               >
-                <h3 className="font-[family-name:var(--font-playfair)] text-xl mb-3">
-                  {r.title}
+                <h3 className="font-[family-name:var(--font-playfair)] text-xl">
+                  {r}
                 </h3>
-                <p className="text-[#A1A1AA] text-sm leading-relaxed">
-                  {r.description}
-                </p>
               </motion.div>
             ))}
           </div>
@@ -1009,19 +990,11 @@ export default function Home() {
             </div>
             <div className="space-y-8">
               <h2 className="font-[family-name:var(--font-playfair)] text-3xl md:text-4xl leading-tight">
-                Twenty-five years
-                <span className="text-[#D4AF37] italic"> at the center of financial markets.</span>
+                Over 25 years, I have helped build, govern and grow financial businesses.
               </h2>
               <p className="text-[#A1A1AA] text-xl leading-relaxed">
-                Compliance leadership at global financial institutions.
-                <br />
-                Board service at regulated stablecoin issuers.
-                <br />
-                Advisory work alongside founders, investors and policymakers in digital finance.
-              </p>
-              <p className="text-[#A1A1AA] text-xl leading-relaxed">
-                That range shapes a simple conviction:
-                <span className="text-[#FAFAFA]"> sound governance and responsible innovation reinforce one another.</span>
+                My experience spans global financial institutions, stablecoins,
+                digital assets, decentralized finance and emerging technologies.
               </p>
             </div>
           </div>
@@ -1061,7 +1034,7 @@ export default function Home() {
               onClick={() => openContact("home-closing-connect")}
               className="btn-gold inline-flex items-center gap-3 min-h-[48px]"
             >
-              Connect with me
+              Connect
               <svg
                 className="w-5 h-5"
                 fill="none"

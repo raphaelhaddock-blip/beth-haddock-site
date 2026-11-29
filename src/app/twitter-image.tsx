@@ -70,7 +70,7 @@ export default async function Image() {
             maxWidth: 800,
           }}
         >
-          Advancing Responsible Innovation in Digital Finance
+          Advancing responsible innovation in digital finance.
         </div>
 
         {/* Bottom accent */}
