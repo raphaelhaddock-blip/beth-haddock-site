@@ -1,8 +1,8 @@
-import Link from "next/link";
 import { Metadata } from "next";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ContactButton from "@/components/ContactButton";
+import PublishedIn from "@/components/PublishedIn";
 
 export const metadata: Metadata = {
   title: "About | Beth Haddock — Chief Legal Officer, Board Director & Strategic Advisor",
@@ -89,7 +89,7 @@ export default function AboutPage() {
           <p className="text-[#a88b63] text-sm tracking-[0.2em] uppercase mb-10">
             Recognition, Speaking &amp; Press
           </p>
-          <div className="flex flex-wrap gap-x-8 gap-y-4 mb-10">
+          <div className="flex flex-wrap gap-x-8 gap-y-4">
             {press.map((p) =>
               p.url ? (
                 <a
@@ -114,20 +114,10 @@ export default function AboutPage() {
               )
             )}
           </div>
-          <p className="text-[#A1A1AA] text-lg leading-relaxed">
-            42 published articles and interviews on crypto regulation, stablecoins,
-            and compliance across outlets including CoinDesk, Decrypt, Nasdaq, and
-            Forbes.{" "}
-            <Link
-              href="/insights"
-              className="text-[#D4AF37] hover:text-[#F5D77A] transition-colors link-gold"
-            >
-              Read the writing
-            </Link>
-            .
-          </p>
         </div>
       </section>
+
+      <PublishedIn />
 
       {/* CTA */}
       <section className="py-24 px-6 border-t border-[#262626]">

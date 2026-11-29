@@ -4,6 +4,7 @@ import { client } from "@/sanity/lib/client";
 import { POSTS_QUERY } from "@/sanity/lib/queries";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import PublishedIn from "@/components/PublishedIn";
 
 export const metadata: Metadata = {
   title: "Insights | Crypto Regulation & Fintech Analysis | Beth Haddock",
@@ -119,6 +120,8 @@ export default async function InsightsPage() {
           )}
         </div>
       </section>
+
+      <PublishedIn />
 
       <Footer />
     </div>
