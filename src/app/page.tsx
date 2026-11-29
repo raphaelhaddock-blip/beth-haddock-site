@@ -635,6 +635,58 @@ export default function Home() {
               )}
             </button>
           </motion.div>
+
+          {/* Book — title and subtitle only (Beth's words, from the cover) */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="mt-16 pt-12 border-t border-[#262626] flex flex-col sm:flex-row gap-8 sm:gap-12 items-start"
+          >
+            <a
+              href="https://www.amazon.com/dp/159932945X"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="block w-40 sm:w-48 flex-shrink-0"
+            >
+              <Image
+                src="/images/beth/book-triple-bottom-line-compliance.jpg"
+                alt="Triple Bottom-Line Compliance by Beth Haddock, book cover"
+                width={658}
+                height={1026}
+                className="w-full h-auto shadow-[0_20px_50px_rgba(0,0,0,0.5)]"
+              />
+            </a>
+            <div>
+              <p className="text-[#D4AF37] text-sm tracking-[0.2em] uppercase mb-4">
+                Book
+              </p>
+              <h3 className="font-[family-name:var(--font-playfair)] text-2xl md:text-3xl mb-2">
+                Triple Bottom-Line Compliance
+              </h3>
+              <p className="text-[#A1A1AA] text-lg mb-6">
+                How to Deliver Protection, Productivity, and Impact
+              </p>
+              <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
+                <a
+                  href="https://www.amazon.com/dp/159932945X"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#D4AF37] hover:text-[#F5D77A] transition-colors"
+                >
+                  Amazon
+                </a>
+                <a
+                  href="https://www.barnesandnoble.com/w/triple-bottom-line-compliance-beth-haddock/1132447730"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-[#D4AF37] hover:text-[#F5D77A] transition-colors"
+                >
+                  Barnes &amp; Noble
+                </a>
+              </div>
+            </div>
+          </motion.div>
         </div>
       </section>
 
