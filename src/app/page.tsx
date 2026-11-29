@@ -7,7 +7,7 @@ import { track } from "@vercel/analytics";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 import ContactForm from "@/components/ContactForm";
-import BookingCTA from "@/components/BookingCTA";
+import Link from "next/link";
 
 
 const credentials = [
@@ -22,21 +22,51 @@ const credentials = [
   { name: "Orca", logo: "/logos/orca.svg", width: 100, height: 32, url: "https://www.orca.so" },
 ];
 
+const headlineFocus = [
+  {
+    title: "Leadership & Governance",
+    description:
+      "Bringing legal expertise, commercial judgment and independent perspective to executive leadership, board governance and strategic decisions.",
+  },
+  {
+    title: "The Evolution of Finance",
+    description:
+      "Advancing the integration of traditional and decentralized financial markets, including stablecoins, tokenization and emerging technologies.",
+  },
+  {
+    title: "Policy & Principles",
+    description:
+      "Advocating for financial privacy, proportionate regulation and market incentives that encourage responsible conduct.",
+  },
+];
+
+const engagementRoles = [
+  "Executive Leadership",
+  "Board Governance",
+  "Strategic Advisory",
+  "Policy & Industry Initiatives",
+];
+
 const focusAreas = [
   {
-    title: "Institutional Readiness",
+    title: "The Evolution of Finance",
     description:
-      "Preparing FinTech and digital asset innovators for the scrutiny of pension funds, endowments, and asset managers.",
+      "The convergence of traditional, centralized and decentralized financial markets.",
   },
   {
-    title: "Regulatory Strategy",
+    title: "Financial Privacy",
     description:
-      "Navigating SEC, OCC, FINRA, NYDFS, and global frameworks. Building compliance that anticipates rather than reacts.",
+      "Protecting individual autonomy while preserving financial integrity.",
   },
   {
-    title: "Board Governance",
+    title: "Intelligent Regulation",
     description:
-      "Leading governance for companies at the intersection of traditional finance and technology.",
+      "Proportionate legal frameworks, effective self-regulation and responsible market incentives.",
+  },
+  {
+    title: "Leadership & Governance",
+    description:
+      "Accountable leadership, independent judgment and sustainable enterprise growth.",
   },
 ];
 
@@ -321,14 +351,14 @@ export default function Home() {
       <section className="min-h-screen relative">
         <div className="grid lg:grid-cols-2 min-h-screen">
           {/* Left: Text Content */}
-          <div className="flex flex-col justify-center px-6 lg:px-12 xl:px-20 py-24 lg:py-12">
+          <div className="flex flex-col justify-center px-6 lg:px-12 xl:px-20 py-24 lg:pt-28 lg:pb-16">
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
               className="text-[#a88b63] text-sm tracking-[0.3em] uppercase mb-8"
             >
-              Fractional General Counsel · Board Director · Strategic Advisor
+              Chief Legal Officer · Board Director · Strategic Advisor
             </motion.p>
 
             <motion.h1
@@ -337,10 +367,9 @@ export default function Home() {
               transition={{ duration: 0.8, delay: 0.1 }}
               className="font-[family-name:var(--font-playfair)] text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-normal leading-[1.1]"
             >
-              I guide stablecoin, fintech, and DeFi companies through{" "}
-              <span className="italic text-[#D4AF37]">
-                licensing, fundraising, and board readiness.
-              </span>
+              Advancing{" "}
+              <span className="italic text-[#D4AF37]">responsible innovation</span>{" "}
+              in digital finance.
             </motion.h1>
 
             <motion.p
@@ -349,7 +378,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.7 }}
               className="text-[#A1A1AA] text-lg md:text-xl mt-10 max-w-lg leading-relaxed"
             >
-              I&apos;ve built operational foundations that let stablecoin issuers, fintech and digital asset innovators get licensed, raise institutional capital, and scale. Now I build them for others.
+              I work at the convergence of traditional, centralized and decentralized finance, championing sustainable growth, financial privacy and market integrity.
             </motion.p>
 
             <motion.div
@@ -358,13 +387,11 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.8 }}
               className="mt-10"
             >
-              <BookingCTA
-                location="home-hero"
-                onFallback={() => setIsContactOpen(true)}
-                bookingLabel="Book a 20-minute intro call"
+              <Link
+                href="/about"
                 className="btn-gold w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-3"
               >
-                Start a conversation
+                Explore my work
                 <svg
                   className="w-5 h-5"
                   fill="none"
@@ -378,19 +405,7 @@ export default function Home() {
                     d="M17 8l4 4m0 0l-4 4m4-4H3"
                   />
                 </svg>
-              </BookingCTA>
-
-              <a
-                href="https://content.stablecon.com/stablecoins-most-influential-list"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-[#D4AF37] hover:text-[#F5D77A] transition-colors text-xs sm:text-sm mt-5"
-              >
-                <svg className="w-4 h-4 flex-shrink-0" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 2l2.4 4.86 5.36.78-3.88 3.78.92 5.34L12 14.24l-4.8 2.52.92-5.34-3.88-3.78 5.36-.78L12 2z" />
-                </svg>
-                Named to Stablecoins Most Influential 2026 · Stablecon
-              </a>
+              </Link>
             </motion.div>
           </div>
 
@@ -403,7 +418,7 @@ export default function Home() {
           >
             <div className="absolute inset-0">
               <Image
-                src="/images/beth/hero-bw.jpeg"
+                src="/images/beth/headshot-2026.jpg"
                 alt="Beth Haddock"
                 fill
                 className="object-cover object-top"
@@ -444,183 +459,55 @@ export default function Home() {
         </motion.div>
       </section>
 
-      {/* How I Work */}
-      <section id="how-i-work" className="py-32 px-6 border-t border-[#262626]">
+      {/* Headline Focus Areas */}
+      <section id="focus" className="py-24 px-6 border-t border-[#262626]">
+        <div className="max-w-5xl mx-auto grid md:grid-cols-3 gap-10 md:gap-12">
+          {headlineFocus.map((area, index) => (
+            <motion.div
+              key={area.title}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ delay: index * 0.1 }}
+              className="border-t border-[#D4AF37]/40 pt-6"
+            >
+              <h2 className="font-[family-name:var(--font-playfair)] text-2xl mb-4">
+                {area.title}
+              </h2>
+              <p className="text-[#A1A1AA] leading-relaxed">{area.description}</p>
+            </motion.div>
+          ))}
+        </div>
+      </section>
+
+      {/* Leadership & Engagement */}
+      <section id="leadership" className="py-32 px-6 border-t border-[#262626]">
         <div className="max-w-5xl mx-auto">
           <motion.p
             initial={{ opacity: 0 }}
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
-            className="text-[#D4AF37] text-sm tracking-[0.2em] uppercase mb-6"
+            className="text-[#D4AF37] text-sm tracking-[0.2em] uppercase mb-16"
           >
-            How I Work
-          </motion.p>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-[#A1A1AA] text-xl mb-16 max-w-2xl"
-          >
-            I take on a limited number of engagements each year to ensure deep partnership with every client.
+            Leadership &amp; Engagement
           </motion.p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {/* Fractional GC Card */}
-            <motion.button
-              onClick={() => openContact("home-card-fractional-gc")}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0 }}
-              className="group card-hover p-6 bg-[#141414] border border-[#262626] hover:border-[#D4AF37] transition-colors block text-left"
-            >
-              <h3 className="font-[family-name:var(--font-playfair)] text-xl mb-3 group-hover:text-[#D4AF37] transition-colors">
-                Fractional GC
-              </h3>
-              <p className="text-[#A1A1AA] text-sm leading-relaxed mb-3">
-                Institutional-grade legal leadership without full-time overhead. I embed with your team to build a legal and compliance infrastructure.
-              </p>
-              <p className="text-xs text-[#8B8B94] italic mb-4">
-                Series A-C crypto/fintech companies
-              </p>
-              <div className="flex items-center gap-2 text-[#D4AF37]">
-                <span className="text-sm">Discuss</span>
-                <svg
-                  className="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={1.5}
-                    d="M17 8l4 4m0 0l-4 4m4-4H3"
-                  />
-                </svg>
-              </div>
-            </motion.button>
-
-            {/* Board Director Card */}
-            <motion.button
-              onClick={() => openContact("home-card-board-director")}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.1 }}
-              className="group card-hover p-6 bg-[#141414] border border-[#262626] hover:border-[#D4AF37] transition-colors block text-left"
-            >
-              <h3 className="font-[family-name:var(--font-playfair)] text-xl mb-3 group-hover:text-[#D4AF37] transition-colors">
-                Board Director
-              </h3>
-              <p className="text-[#A1A1AA] text-sm leading-relaxed mb-3">
-                Independent governance for companies bridging traditional finance and blockchain innovation.
-              </p>
-              <p className="text-xs text-[#8B8B94] italic mb-4">
-                NYDFS licensing, institutional adoption
-              </p>
-              <div className="flex items-center gap-2 text-[#D4AF37]">
-                <span className="text-sm">Discuss</span>
-                <svg
-                  className="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={1.5}
-                    d="M17 8l4 4m0 0l-4 4m4-4H3"
-                  />
-                </svg>
-              </div>
-            </motion.button>
-
-            {/* Strategic Advisor Card */}
-            <motion.button
-              onClick={() => openContact("home-card-strategic-advisor")}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.2 }}
-              className="group card-hover p-6 bg-[#141414] border border-[#262626] hover:border-[#D4AF37] transition-colors block text-left"
-            >
-              <h3 className="font-[family-name:var(--font-playfair)] text-xl mb-3 group-hover:text-[#D4AF37] transition-colors">
-                Strategic Advisor
-              </h3>
-              <p className="text-[#A1A1AA] text-sm leading-relaxed mb-3">
-                Targeted guidance on regulatory strategy, deal structuring, or crisis navigation.
-              </p>
-              <p className="text-xs text-[#8B8B94] italic mb-4">
-                M&A, enforcement response
-              </p>
-              <div className="flex items-center gap-2 text-[#D4AF37]">
-                <span className="text-sm">Discuss</span>
-                <svg
-                  className="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={1.5}
-                    d="M17 8l4 4m0 0l-4 4m4-4H3"
-                  />
-                </svg>
-              </div>
-            </motion.button>
-
-            {/* Special Projects Card */}
-            <motion.button
-              onClick={() => openContact("home-card-special-projects")}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: 0.3 }}
-              className="group card-hover p-6 bg-[#141414] border border-[#262626] hover:border-[#D4AF37] transition-colors block text-left"
-            >
-              <h3 className="font-[family-name:var(--font-playfair)] text-xl mb-3 group-hover:text-[#D4AF37] transition-colors">
-                Special Projects
-              </h3>
-              <p className="text-[#A1A1AA] text-sm leading-relaxed mb-3">
-                Cybersecurity incident response, cross-border M&A integration, RegTech development, and compliance program builds.
-              </p>
-              <p className="text-xs text-[#8B8B94] italic mb-4">
-                Complex, high-stakes engagements
-              </p>
-              <div className="flex items-center gap-2 text-[#D4AF37]">
-                <span className="text-sm">Discuss</span>
-                <svg
-                  className="w-4 h-4 group-hover:translate-x-1 transition-transform"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
-                >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={1.5}
-                    d="M17 8l4 4m0 0l-4 4m4-4H3"
-                  />
-                </svg>
-              </div>
-            </motion.button>
+            {engagementRoles.map((r, index) => (
+              <motion.div
+                key={r}
+                initial={{ opacity: 0, y: 30 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ delay: index * 0.1 }}
+                className="p-6 bg-[#141414] border border-[#262626]"
+              >
+                <h3 className="font-[family-name:var(--font-playfair)] text-xl">
+                  {r}
+                </h3>
+              </motion.div>
+            ))}
           </div>
-
-          {/* Qualification Statement */}
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            className="text-[#A1A1AA] text-lg mt-16 max-w-3xl mx-auto text-center leading-relaxed"
-          >
-            I work with founders, boards, and executives building infrastructure for digital finance, AI and FinTech.
-            If you&apos;re navigating <span className="text-[#FAFAFA]">SEC, OCC, NYDFS, or emerging AI/crypto regulatory frameworks</span>—we should talk.
-          </motion.p>
         </div>
       </section>
 
@@ -634,7 +521,7 @@ export default function Home() {
       >
         <div className="max-w-6xl mx-auto">
           <p className="text-[#D4AF37] text-sm tracking-[0.2em] uppercase mb-10 text-center">
-            Trusted By
+            Professional Experience
           </p>
           <div className="flex flex-wrap justify-center items-center gap-x-10 gap-y-6 md:gap-x-12 lg:gap-x-16">
             {credentials.map((cred, index) => (
@@ -1049,10 +936,10 @@ export default function Home() {
             viewport={{ once: true }}
             className="text-[#D4AF37] text-sm tracking-[0.2em] uppercase mb-16"
           >
-            Areas of Focus
+            Perspectives &amp; Priorities
           </motion.p>
 
-          <div className="grid md:grid-cols-3 gap-8">
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {focusAreas.map((area, index) => (
               <motion.div
                 key={area.title}
@@ -1068,21 +955,6 @@ export default function Home() {
                 <p className="text-[#A1A1AA] leading-relaxed">
                   {area.description}
                 </p>
-                <div className="mt-6 text-[#D4AF37]">
-                  <svg
-                    className="w-5 h-5"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={1.5}
-                      d="M17 8l4 4m0 0l-4 4m4-4H3"
-                    />
-                  </svg>
-                </div>
               </motion.div>
             ))}
           </div>
@@ -1106,21 +978,11 @@ export default function Home() {
             </div>
             <div className="space-y-8">
               <h2 className="font-[family-name:var(--font-playfair)] text-3xl md:text-4xl leading-tight">
-                I&apos;ve been in the room
-                <span className="text-[#D4AF37] italic"> when it mattered.</span>
+                Over 25 years, I have helped build, govern and grow financial businesses.
               </h2>
               <p className="text-[#A1A1AA] text-xl leading-relaxed">
-                Board seats at regulated stablecoin issuers.
-                <br />
-                GC leadership at companies raising institutional capital.
-                <br />
-                Advisory work through enforcement actions and acquisitions.
-                <br />
-                <span className="text-[#FAFAFA]">I build infrastructure that survives scrutiny.</span>
-              </p>
-              <p className="text-[#A1A1AA] text-xl leading-relaxed">
-                When you work with me, you get someone who has done the work—not just studied it.
-                <span className="text-[#FAFAFA]"> That&apos;s the difference between advice and execution.</span>
+                My experience spans global financial institutions, stablecoins,
+                digital assets, decentralized finance and emerging technologies.
               </p>
             </div>
           </div>
@@ -1136,9 +998,8 @@ export default function Home() {
             viewport={{ once: true }}
             className="font-[family-name:var(--font-playfair)] text-4xl md:text-5xl lg:text-6xl mb-6"
           >
-            Ready to navigate the
-            <br />
-            <span className="italic text-[#D4AF37]">future of regulated markets?</span>
+            Moving finance{" "}
+            <span className="italic text-[#D4AF37]">forward.</span>
           </motion.h2>
 
           <motion.p
@@ -1148,7 +1009,7 @@ export default function Home() {
             transition={{ delay: 0.1 }}
             className="text-[#A1A1AA] text-lg mb-10 max-w-xl mx-auto"
           >
-            Whether you need fractional legal leadership, board governance, or strategic advice—let&apos;s discuss your challenge.
+            I welcome dialogue with leaders, boards and policymakers shaping the next generation of financial markets.
           </motion.p>
 
           <motion.div
@@ -1157,13 +1018,11 @@ export default function Home() {
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
           >
-            <BookingCTA
-              location="home-footer-cta"
-              onFallback={() => setIsContactOpen(true)}
-              bookingLabel="Book a 20-minute intro call"
-              className="btn-gold inline-flex items-center gap-3"
+            <button
+              onClick={() => openContact("home-closing-connect")}
+              className="btn-gold inline-flex items-center gap-3 min-h-[48px]"
             >
-              Discuss Your Challenge
+              Connect
               <svg
                 className="w-5 h-5"
                 fill="none"
@@ -1177,7 +1036,7 @@ export default function Home() {
                   d="M17 8l4 4m0 0l-4 4m4-4H3"
                 />
               </svg>
-            </BookingCTA>
+            </button>
           </motion.div>
         </div>
       </section>

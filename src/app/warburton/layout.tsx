@@ -1,23 +1,12 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Warburton Advisers | Governance & Compliance for Digital Assets",
-  description:
-    "Sustainable governance and compliance solutions for blockchain and financial services. Fractional GC, Board Services, and Strategic Advisory from deep institutional experience.",
-  keywords: [
-    "warburton advisers",
-    "crypto compliance firm",
-    "digital asset governance",
-    "blockchain legal services",
-    "fractional GC services",
-    "fintech compliance advisory",
-    "NYDFS licensing",
-    "stablecoin governance",
-  ],
+  title: "Warburton Advisers | Beth Haddock",
+  description: "Advancing responsible innovation in digital finance.",
+  keywords: ["warburton advisers", "Beth Haddock"],
   openGraph: {
-    title: "Warburton Advisers | Governance & Compliance for Digital Assets",
-    description:
-      "Sustainable governance and compliance solutions for blockchain and financial services.",
+    title: "Warburton Advisers | Beth Haddock",
+    description: "Advancing responsible innovation in digital finance.",
     type: "website",
   },
 };
