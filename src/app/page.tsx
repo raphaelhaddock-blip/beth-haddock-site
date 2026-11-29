@@ -367,7 +367,7 @@ export default function Home() {
       <section className="min-h-screen relative">
         <div className="grid lg:grid-cols-2 min-h-screen">
           {/* Left: Text Content */}
-          <div className="flex flex-col justify-center px-6 lg:px-12 xl:px-20 py-24 lg:py-12">
+          <div className="flex flex-col justify-center px-6 lg:px-12 xl:px-20 py-24 lg:pt-28 lg:pb-16">
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
