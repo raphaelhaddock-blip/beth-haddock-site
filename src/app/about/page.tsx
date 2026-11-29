@@ -28,14 +28,6 @@ export const metadata: Metadata = {
   },
 };
 
-const roles: { role: string; org: string; url?: string }[] = [
-  {
-    role: "Chief Legal Officer",
-    org: "Mesh Connect",
-    url: "https://www.meshpay.com/about-us",
-  },
-];
-
 const press: { name: string; detail: string; url?: string }[] = [
   {
     name: "Stablecon",
@@ -87,39 +79,6 @@ export default function AboutPage() {
               innovation, individual freedom and market integrity can reinforce
               one another.
             </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Roles */}
-      <section className="py-20 px-6 border-t border-[#262626] bg-[#141414]">
-        <div className="max-w-3xl mx-auto">
-          <p className="text-[#a88b63] text-sm tracking-[0.2em] uppercase mb-10">
-            Roles
-          </p>
-          <div className="divide-y divide-[#262626]">
-            {roles.map((r) => (
-              <div
-                key={`${r.role}-${r.org}`}
-                className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-1 sm:gap-8 py-6"
-              >
-                <h2 className="font-[family-name:var(--font-playfair)] text-xl md:text-2xl text-[#FAFAFA]">
-                  {r.role}
-                </h2>
-                {r.url ? (
-                  <a
-                    href={r.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-[#A1A1AA] hover:text-[#D4AF37] transition-colors sm:text-right"
-                  >
-                    {r.org}
-                  </a>
-                ) : (
-                  <p className="text-[#A1A1AA] sm:text-right">{r.org}</p>
-                )}
-              </div>
-            ))}
           </div>
         </div>
       </section>
