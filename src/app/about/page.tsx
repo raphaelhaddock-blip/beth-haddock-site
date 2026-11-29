@@ -35,10 +35,6 @@ const roles: { role: string; org: string; url?: string }[] = [
     url: "https://www.meshpay.com/about-us",
   },
   {
-    role: "Former Chief Legal Officer",
-    org: "Franklin Templeton",
-  },
-  {
     role: "Former Chief Compliance Officer",
     org: "Guggenheim",
   },

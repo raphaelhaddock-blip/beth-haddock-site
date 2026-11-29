@@ -394,7 +394,7 @@ export default function Home() {
               transition={{ duration: 0.6, delay: 0.7 }}
               className="text-[#A1A1AA] text-lg md:text-xl mt-10 max-w-lg leading-relaxed"
             >
-              At the convergence of traditional, centralized and decentralized finance, my focus is on sustainable growth, financial privacy and market integrity.
+              I work at the convergence of traditional, centralized and decentralized finance, championing sustainable growth, financial privacy and market integrity.
             </motion.p>
 
             <motion.div
@@ -407,7 +407,7 @@ export default function Home() {
                 href="/about"
                 className="btn-gold w-full sm:w-auto min-h-[48px] inline-flex items-center justify-center gap-3"
               >
-                About me
+                Explore my work
                 <svg
                   className="w-5 h-5"
                   fill="none"
@@ -1013,7 +1013,7 @@ export default function Home() {
                 <span className="text-[#D4AF37] italic"> at the center of financial markets.</span>
               </h2>
               <p className="text-[#A1A1AA] text-xl leading-relaxed">
-                Chief legal and compliance leadership at global financial institutions.
+                Compliance leadership at global financial institutions.
                 <br />
                 Board service at regulated stablecoin issuers.
                 <br />
