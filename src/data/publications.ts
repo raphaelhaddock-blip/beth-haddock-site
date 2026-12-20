@@ -3,6 +3,12 @@ export type Publication = { outlet: string; title: string; date: string; url: st
 export const publications: Publication[] = [
   // 2026
   {
+    outlet: "CoinDesk",
+    title: "Crypto for Advisors: Payments, trust and AI: the year in digital assets",
+    date: "December 2026",
+    url: "https://www.coindesk.com/coindesk-indices/2026/12/17/crypto-for-advisors-payments-trust-and-ai-the-year-in-digital-assets",
+  },
+  {
     outlet: "Mesh",
     title: "Operating Through Fragmentation: The State of Digital Money 2026",
     date: "2026",
